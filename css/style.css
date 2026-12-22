@@ -1614,34 +1614,64 @@ p {
 
 .cat-nav-link {
   flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-size: 0.8rem;
   font-weight: 500;
   letter-spacing: 0.02em;
   color: var(--ink-muted);
-  padding: 6px 14px;
+  padding: 5px 13px 5px 6px;
   border-radius: 999px;
-  border: 1px solid transparent;
-  background: transparent;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
   white-space: nowrap;
-  transition: background var(--transition), color var(--transition), border-color var(--transition);
+  transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.cat-nav-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid rgba(27, 22, 19, 0.12);
 }
 
 .cat-nav-link:hover,
 .cat-nav-link.active {
   background: var(--bg-card);
   color: var(--ink);
-  border-color: var(--border-strong);
+  border-color: var(--accent);
+  transform: translateY(-1px);
 }
 
 .cat-nav-link--featured {
   background: var(--bg-dark);
   color: #E8C688;
+  border-color: var(--bg-dark);
 }
 
 .cat-nav-link--featured:hover {
   background: #2C231E;
   color: #F5DCAC;
-  border-color: transparent;
+  border-color: #E8C688;
+}
+
+.category-grid--8 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1080px) {
+  .category-grid--8 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .category-grid--8 {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Editorial Fashion Lookbook Hero */

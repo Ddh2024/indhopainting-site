@@ -459,7 +459,11 @@
     // Categories Menu Bar & Hero Lookbook Cards
     document.querySelectorAll(".cat-nav-link[data-cat-nav]").forEach((a) => {
       const slug = a.getAttribute("data-cat-nav");
-      if (d.shop.tabs[slug]) a.textContent = d.shop.tabs[slug];
+      if (d.shop.tabs[slug]) {
+        const sp = a.querySelector("span");
+        if (sp) sp.textContent = d.shop.tabs[slug];
+        else a.textContent = d.shop.tabs[slug];
+      }
     });
     document.querySelectorAll(".hero-look-card[data-cat-nav]").forEach((a) => {
       const slug = a.getAttribute("data-cat-nav");
