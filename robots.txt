@@ -1,0 +1,22 @@
+# Somali Cloud Store (indhopainting.com)
+# Content-Signal: search=yes, ai-train=no
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://indhopainting.com/sitemap.xml
