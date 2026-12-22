@@ -1,4 +1,4 @@
-# Somali Cloud Store (indhopainting.com)
+# Hibo Online Shop (indhopainting.com)
 # Content-Signal: search=yes, ai-train=no
 
 User-agent: *

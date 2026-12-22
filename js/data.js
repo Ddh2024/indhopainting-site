@@ -1,9 +1,9 @@
 /* ==========================================================================
-   Somali Cloud Store — Product Catalog & Store Data
+   Hibo Online Shop — Product Catalog & Store Data
    ========================================================================== */
 
 window.SCS_STORE = {
-  brand: "Somali Cloud Store",
+  brand: "Hibo Online Shop",
   domain: "https://indhopainting.com",
   email: "dayebhussein@gmail.com",
   freeShippingThresholdEUR: 75,

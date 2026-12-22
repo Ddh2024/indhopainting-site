@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Somali Cloud Store — Interactive Storefront Engine
+   Hibo Online Shop — Interactive Storefront Engine
    Cart Drawer, Currency Switcher, Shop Filtering, Product Detail & Checkout
    ========================================================================== */
 
@@ -293,8 +293,8 @@
         </div>
         <div style="display:flex;gap:8px;align-items:flex-end;">
           <div class="field-group" style="flex:1;">
-            <label for="co-promo">Promo Code (Try SOMALI10)</label>
-            <input id="co-promo" class="input-field" value="${escapeAttr(state.promoCode)}" placeholder="SOMALI10">
+            <label for="co-promo">Promo Code (Try HIBO10)</label>
+            <input id="co-promo" class="input-field" value="${escapeAttr(state.promoCode)}" placeholder="HIBO10">
           </div>
           <button type="button" class="btn btn-outline btn-sm" id="apply-promo-btn" style="height:42px;">Apply</button>
         </div>
@@ -313,14 +313,14 @@
 
     document.getElementById("apply-promo-btn").addEventListener("click", () => {
       const code = document.getElementById("co-promo").value.trim().toUpperCase();
-      if (code === "SOMALI10") {
-        state.promoCode = "SOMALI10";
+      if ((code === "HIBO10" || code === "HIBO10")) {
+        state.promoCode = "HIBO10";
         state.promoDiscount = 0.1;
         renderCart();
         renderCheckoutForm();
-        showToast("Promo code SOMALI10 applied (10% off)");
+        showToast("Promo code HIBO10 applied (10% off)");
       } else {
-        showToast("Invalid promo code — try SOMALI10");
+        showToast("Invalid promo code — try HIBO10");
       }
     });
 
@@ -569,7 +569,7 @@
         e.preventDefault();
         const emailInput = form.querySelector("input[type='email']");
         if (emailInput && emailInput.value.trim()) {
-          showToast("Welcome to Somali Cloud Store — check your inbox for 10% off (SOMALI10).");
+          showToast("Welcome to Hibo Online Shop — check your inbox for 10% off (HIBO10).");
           emailInput.value = "";
         }
       });
