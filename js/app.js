@@ -653,9 +653,48 @@
 
     bindAddButtons(document);
     renderCart();
+    initHomeFilter();
     initShopPage();
     initProductDetailPage();
     initForms();
+    initScrollReveal();
     if (state.currency !== "EUR") refreshVisiblePrices();
   });
+
+  function initHomeFilter() {
+    const grid = document.getElementById("home-product-grid");
+    const buttons = document.querySelectorAll("[data-home-filter]");
+    if (!grid || !buttons.length) return;
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const slug = btn.getAttribute("data-home-filter");
+        buttons.forEach((b) => b.classList.toggle("active", b === btn));
+        grid.querySelectorAll(".product-card").forEach((card) => {
+          const addBtn = card.querySelector("[data-add-to-cart]");
+          const id = addBtn ? addBtn.getAttribute("data-add-to-cart") : "";
+          const prod = STORE.products.find((p) => p.id === id);
+          const show = slug === "all" || (prod && prod.categorySlug === slug);
+          card.style.display = show ? "" : "none";
+        });
+      });
+    });
+  }
+
+  function initScrollReveal() {
+    if (!("IntersectionObserver" in window)) return;
+    const targets = document.querySelectorAll(".section-header, .editorial-split, .bento-collections .category-card, .review-card, .newsletter-box");
+    targets.forEach((el) => el.classList.add("reveal"));
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    targets.forEach((el) => io.observe(el));
+  }
 })();
