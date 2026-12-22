@@ -456,6 +456,17 @@
       if (navMap[href]) a.textContent = navMap[href];
     });
 
+    // Categories Menu Bar & Hero Lookbook Cards
+    document.querySelectorAll(".cat-nav-link[data-cat-nav]").forEach((a) => {
+      const slug = a.getAttribute("data-cat-nav");
+      if (d.shop.tabs[slug]) a.textContent = d.shop.tabs[slug];
+    });
+    document.querySelectorAll(".hero-look-card[data-cat-nav]").forEach((a) => {
+      const slug = a.getAttribute("data-cat-nav");
+      const lbl = a.querySelector(".hero-look-label > span:first-child");
+      if (lbl && d.shop.tabs[slug]) lbl.textContent = d.shop.tabs[slug];
+    });
+
     // Header bag label
     const bagSpan = document.querySelector("#header-cart-btn > span:first-child");
     if (bagSpan) bagSpan.textContent = d.nav.bag;

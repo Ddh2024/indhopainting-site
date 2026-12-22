@@ -103,7 +103,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo" aria-label="Hibo Online Shop Home">
-        <span class="brand-mark" aria-hidden="true">H</span>
+        <img src="assets/logo.svg" alt="Hibo Online Shop logo" class="brand-logo-img" width="38" height="38">
         <span>Hibo Online Shop</span>
       </a>
 
@@ -132,6 +132,19 @@
     </div>
   </header>
 
+  <nav class="category-nav-bar" aria-label="Shop categories">
+    <div class="container category-nav-inner">
+      <a href="shop.html" class="cat-nav-link cat-nav-link--featured" data-cat-nav="all">All Pieces</a>
+      <a href="shop.html?category=abayas" class="cat-nav-link" data-cat-nav="abayas">Abayas</a>
+      <a href="shop.html?category=hijabs" class="cat-nav-link" data-cat-nav="hijabs">Hijabs</a>
+      <a href="shop.html?category=women-somali-clothes" class="cat-nav-link" data-cat-nav="women-somali-clothes">Women's Somali Clothes</a>
+      <a href="shop.html?category=men-somali-clothes" class="cat-nav-link" data-cat-nav="men-somali-clothes">Men's Somali Clothes</a>
+      <a href="shop.html?category=home-fragrance" class="cat-nav-link" data-cat-nav="home-fragrance">Frankincense &amp; Home</a>
+      <a href="shop.html?category=spices-pantry" class="cat-nav-link" data-cat-nav="spices-pantry">Spices &amp; Pantry</a>
+      <a href="shop.html?category=artisan-crafts" class="cat-nav-link" data-cat-nav="artisan-crafts">Artisan Crafts</a>
+    </div>
+  </nav>
+
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
     <a href="index.html">Home</a>
     <a href="shop.html">Shop All</a>
@@ -152,7 +165,8 @@
         <div class="hero-overlay"></div>
       </div>
 
-      <div class="container hero-content">
+      <div class="container hero-split">
+        <div class="hero-content">
         <span class="eyebrow">Horn of Africa Craft &amp; Botanicals</span>
         <h1>Timeless Somali heritage, curated for modern homes.</h1>
         <p class="lead">
@@ -175,6 +189,37 @@
             <strong>2–5 Days EU</strong>
             Tracked worldwide delivery
           </div>
+        </div>
+      </div>
+        <div class="hero-lookbook" aria-label="Featured fashion collections">
+          <a href="shop.html?category=abayas" class="hero-look-card" data-cat-nav="abayas">
+            <picture>
+              <source srcset="assets/images/abaya.webp" type="image/webp">
+              <img src="assets/images/abaya.jpg" alt="Embroidered Silk-Crepe Abaya" width="500" height="625">
+            </picture>
+            <span class="hero-look-label"><span>Abayas</span><span>&rarr;</span></span>
+          </a>
+          <a href="shop.html?category=hijabs" class="hero-look-card" data-cat-nav="hijabs">
+            <picture>
+              <source srcset="assets/images/hijab.webp" type="image/webp">
+              <img src="assets/images/hijab.jpg" alt="Medina Silk and Chiffon Hijabs" width="500" height="625">
+            </picture>
+            <span class="hero-look-label"><span>Hijabs</span><span>&rarr;</span></span>
+          </a>
+          <a href="shop.html?category=women-somali-clothes" class="hero-look-card" data-cat-nav="women-somali-clothes">
+            <picture>
+              <source srcset="assets/images/guntiino.webp" type="image/webp">
+              <img src="assets/images/guntiino.jpg" alt="Women's Somali Clothes: Dirac and Guntiino" width="500" height="625">
+            </picture>
+            <span class="hero-look-label"><span>Women's Somali Clothes</span><span>&rarr;</span></span>
+          </a>
+          <a href="shop.html?category=men-somali-clothes" class="hero-look-card" data-cat-nav="men-somali-clothes">
+            <picture>
+              <source srcset="assets/images/macawis.webp" type="image/webp">
+              <img src="assets/images/macawis.jpg" alt="Men's Somali Clothes: Woven Cotton Macawis" width="500" height="625">
+            </picture>
+            <span class="hero-look-label"><span>Men's Somali Clothes</span><span>&rarr;</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -634,7 +679,7 @@
       <div class="footer-grid">
         <div class="footer-col">
           <a href="index.html" class="brand-logo" style="margin-bottom:14px;color:#FAF6F0;">
-            <span class="brand-mark" style="background:#E8C688;color:#1B1613;">H</span>
+            <img src="assets/logo.svg" alt="Hibo Online Shop logo" class="brand-logo-img" width="38" height="38">
             <span>Hibo Online Shop</span>
           </a>
           <p style="font-size:0.88rem;color:var(--ink-on-dark-muted);max-width:34ch;">

@@ -1571,3 +1571,205 @@ p {
     font-size: 0.68rem;
   }
 }
+
+/* Luxury SVG Logo Mark */
+.brand-logo-img {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  flex-shrink: 0;
+  display: block;
+  box-shadow: 0 2px 8px rgba(27, 22, 19, 0.16);
+}
+
+@media (max-width: 560px) {
+  .brand-logo-img {
+    width: 30px;
+    height: 30px;
+    border-radius: 7px;
+  }
+}
+
+/* Categories Menu Bar */
+.category-nav-bar {
+  background: var(--bg-alt);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  z-index: 80;
+}
+
+.category-nav-inner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-block: 10px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.category-nav-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-nav-link {
+  flex: 0 0 auto;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink-muted);
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  white-space: nowrap;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.cat-nav-link:hover,
+.cat-nav-link.active {
+  background: var(--bg-card);
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+.cat-nav-link--featured {
+  background: var(--bg-dark);
+  color: #E8C688;
+}
+
+.cat-nav-link--featured:hover {
+  background: #2C231E;
+  color: #F5DCAC;
+  border-color: transparent;
+}
+
+/* Editorial Fashion Lookbook Hero */
+.hero-split {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 56px);
+  padding-block: clamp(44px, 6vw, 72px);
+}
+
+.hero-split .hero-content {
+  padding-block: 0;
+}
+
+.hero-lookbook {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.hero-look-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border: 1px solid rgba(232, 198, 136, 0.28);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.32);
+  display: block;
+}
+
+.hero-look-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-look-card:hover img {
+  transform: scale(1.06);
+}
+
+.hero-look-label {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  background: rgba(24, 18, 15, 0.8);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FAF6F0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 7px 11px;
+  border-radius: 6px;
+  border: 1px solid rgba(232, 198, 136, 0.24);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+  }
+  .hero-lookbook {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-lookbook {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+}
+
+/* Full-Bleed Photographic Page Banners */
+.page-hero--banner {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-dark);
+  color: var(--ink-on-dark);
+  padding-block: clamp(56px, 7vw, 96px);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.page-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+  filter: saturate(0.95);
+}
+
+.page-hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(95deg, rgba(22, 17, 14, 0.9) 0%, rgba(22, 17, 14, 0.68) 55%, rgba(22, 17, 14, 0.48) 100%);
+}
+
+.page-hero--banner .container {
+  position: relative;
+  z-index: 2;
+}
+
+.page-hero--banner h1 {
+  color: #FAF6F0;
+}
+
+.page-hero--banner .lead {
+  color: rgba(250, 246, 240, 0.84);
+}
+
+.page-hero--banner .breadcrumbs,
+.page-hero--banner .breadcrumbs a {
+  color: rgba(232, 198, 136, 0.9);
+}
+
