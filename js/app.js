@@ -352,8 +352,21 @@
     });
   }
 
+  function loc(p) {
+    return window.HIBO_I18N ? window.HIBO_I18N.localizeProduct(p) : p;
+  }
+
+  function tr(key, vars, fallback) {
+    if (window.HIBO_I18N) {
+      const val = window.HIBO_I18N.t(key, vars);
+      if (val) return val;
+    }
+    return fallback;
+  }
+
   /* ---- Dynamic Product Card Renderer ---- */
-  function productCardHTML(product) {
+  function productCardHTML(rawProduct) {
+    const product = loc(rawProduct);
     return `
       <article class="product-card" data-product-id="${product.id}">
         <a href="product.html?id=${product.id}" class="product-media">
@@ -372,7 +385,7 @@
               <span class="price-val">${formatMoney(product.priceEUR)}</span>
               <span class="unit">${escapeHtml(product.unit)}</span>
             </div>
-            <button type="button" class="btn btn-dark btn-sm" data-add-to-cart="${product.id}">Add to Bag</button>
+            <button type="button" class="btn btn-dark btn-sm" data-add-to-cart="${product.id}">${escapeHtml(tr("shop.addToBag", null, "Add to Bag"))}</button>
           </div>
         </div>
       </article>
@@ -429,22 +442,24 @@
       const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
       const sort = sortSelect ? sortSelect.value : "featured";
 
-      let items = STORE.products.filter((p) => {
-        const catOk = activeCat === "all" || p.categorySlug === activeCat;
+      let items = STORE.products.filter((raw) => {
+        const p = loc(raw);
+        const catOk = activeCat === "all" || raw.categorySlug === activeCat;
         const textOk =
           !q ||
           p.name.toLowerCase().includes(q) ||
           p.shortDesc.toLowerCase().includes(q) ||
-          p.category.toLowerCase().includes(q);
+          p.category.toLowerCase().includes(q) ||
+          raw.name.toLowerCase().includes(q);
         return catOk && textOk;
       });
 
       if (sort === "price-asc") items = [...items].sort((a, b) => a.priceEUR - b.priceEUR);
       if (sort === "price-desc") items = [...items].sort((a, b) => b.priceEUR - a.priceEUR);
-      if (sort === "name") items = [...items].sort((a, b) => a.name.localeCompare(b.name));
+      if (sort === "name") items = [...items].sort((a, b) => loc(a).name.localeCompare(loc(b).name));
 
       if (countLabel) {
-        countLabel.textContent = `Showing ${items.length} of ${STORE.products.length} curated pieces`;
+        countLabel.textContent = tr("shop.showing", { n: items.length, total: STORE.products.length }, `Showing ${items.length} of ${STORE.products.length} curated pieces`);
       }
 
       if (items.length === 0) {
@@ -458,6 +473,7 @@
 
     if (searchInput) searchInput.addEventListener("input", renderShop);
     if (sortSelect) sortSelect.addEventListener("change", renderShop);
+    window.addEventListener("hibo:langchange", renderShop);
     renderShop();
   }
 
