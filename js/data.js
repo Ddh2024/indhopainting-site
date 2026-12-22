@@ -86,10 +86,57 @@ window.SCS_STORE = {
       }
     },
     {
+      id: "abaya",
+      name: "Embroidered Silk-Crepe Open Abaya",
+      category: "Abayas",
+      categorySlug: "abayas",
+      badge: "New Arrival",
+      priceEUR: 94.00,
+      unit: "Abaya + Matching Belt",
+      image: "assets/images/abaya.webp",
+      fallback: "assets/images/abaya.jpg",
+      shortDesc: "Flowing espresso-black silk-crepe open-front abaya with delicate warm gold cuff and lapel embroidery.",
+      description: "Tailored for effortless grace from everyday elegance to Eid gatherings. Cut from breathable, wrinkle-resistant Medina silk-crepe in deep espresso-black, finished with fine metallic gold-thread floral piping along the front lapel and wide sleeves, complete with a matching waist tie and chiffon sheila.",
+      variants: [
+        { label: "Length 54 (S–M)", priceEUR: 94.00 },
+        { label: "Length 56 (M–L)", priceEUR: 94.00 },
+        { label: "Length 58 (L–XL)", priceEUR: 98.00 }
+      ],
+      specs: {
+        "Fabric": "Premium Breathable Silk-Crepe",
+        "Included": "Open-front Abaya, Matching Belt & Sheer Sheila",
+        "Detailing": "Fine gold-thread lapel and cuff embroidery",
+        "Care": "Gentle cold wash or steam refresh"
+      }
+    },
+    {
+      id: "hijab",
+      name: "Medina Silk & Chiffon Hijab Trio",
+      category: "Hijabs",
+      categorySlug: "hijabs",
+      badge: "3-Piece Set",
+      priceEUR: 38.00,
+      unit: "Sand · Sage · Cocoa",
+      image: "assets/images/hijab.webp",
+      fallback: "assets/images/hijab.jpg",
+      shortDesc: "Three opaque, ultra-soft Medina silk and fine chiffon hijabs in timeless warm neutral tones.",
+      description: "Curated for effortless daily drape without slipping. This three-piece set pairs our bestselling warm sand beige, muted olive sage, and rich cocoa brown hijabs—cut generously for versatile wrapping and breathable all-season comfort.",
+      variants: [
+        { label: "Complete 3-Piece Neutral Trio", priceEUR: 38.00 },
+        { label: "3-Piece Trio + Magnetic Hijab Pins", priceEUR: 44.00 }
+      ],
+      specs: {
+        "Fabric": "Soft Opaque Medina Silk & Fine Chiffon",
+        "Dimensions": "195 cm × 75 cm (Generous Full Coverage)",
+        "Shades Included": "Warm Sand, Olive Sage, Rich Cocoa",
+        "Care": "Hand wash cold or delicate machine cycle"
+      }
+    },
+    {
       id: "dirac",
       name: "Silk-Chiffon Dirac Ensemble",
-      category: "Attire & Textiles",
-      categorySlug: "attire-textiles",
+      category: "Women's Somali Clothes",
+      categorySlug: "women-somali-clothes",
       badge: "Ceremonial",
       priceEUR: 118.00,
       unit: "Dirac + Garbasaar",
@@ -109,20 +156,44 @@ window.SCS_STORE = {
       }
     },
     {
+      id: "guntiino",
+      name: "Handwoven Benadir Guntiino Wrap",
+      category: "Women's Somali Clothes",
+      categorySlug: "women-somali-clothes",
+      badge: "Heritage Weave",
+      priceEUR: 86.00,
+      unit: "Traditional 4-Yard Wrap",
+      image: "assets/images/guntiino.webp",
+      fallback: "assets/images/guntiino.jpg",
+      shortDesc: "Authentic Benadir-inspired woven cotton-silk Guntiino in terracotta crimson, burnt gold, and ivory.",
+      description: "A timeless tribute to Somali women's heritage attire. Loom-woven in rich terracotta, warm ochre gold, and ivory geometric bands with hand-knotted fringe tassels, our Guntiino drapes gracefully for cultural celebrations, weddings, and traditional ceremonies.",
+      variants: [
+        { label: "Classic 4-Yard Guntiino", priceEUR: 86.00 },
+        { label: "Guntiino + Matching Shawl", priceEUR: 108.00 }
+      ],
+      specs: {
+        "Material": "Handwoven Cotton-Silk Blend (Alindi-inspired)",
+        "Length": "365 cm × 115 cm with hand-knotted fringe",
+        "Palette": "Terracotta Crimson, Burnt Gold & Ivory",
+        "Care": "Gentle hand wash cold, lay flat to dry"
+      }
+    },
+    {
       id: "macawis",
       name: "Heritage Woven Cotton Macawis",
-      category: "Attire & Textiles",
-      categorySlug: "attire-textiles",
+      category: "Men's Somali Clothes",
+      categorySlug: "men-somali-clothes",
       badge: "Artisan Weave",
       priceEUR: 42.00,
       unit: "100% Combed Cotton",
       image: "assets/images/macawis.webp",
       fallback: "assets/images/macawis.jpg",
-      shortDesc: "Breathable fine-combed cotton traditional Somali sarong in deep indigo, ochre gold, and ivory.",
+      shortDesc: "Breathable fine-combed cotton traditional Somali men's sarong in deep indigo, ochre gold, and ivory.",
       description: "Designed for all-day comfort at home and celebratory gatherings alike. Loom-woven from high-thread-count combed cotton that softens with every wash, featuring crisp geometric heritage borders in indigo navy, ochre gold, and warm sandstone.",
       variants: [
         { label: "Indigo & Ochre (Standard)", priceEUR: 42.00 },
-        { label: "Indigo & Ochre (Gift Boxed)", priceEUR: 48.00 }
+        { label: "Indigo & Ochre (Gift Boxed)", priceEUR: 48.00 },
+        { label: "Complete Men's Set: Macawis + Embroidered Koofiyad", priceEUR: 68.00 }
       ],
       specs: {
         "Material": "100% Long-Staple Combed Cotton",
