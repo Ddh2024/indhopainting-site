@@ -1,0 +1,14 @@
+{
+  "name": "Somali Cloud Store",
+  "version": "1.0.0",
+  "description": "Authentic Somali frankincense, spices, Qaxwo coffee, silk Dirac attire, cotton Macawis, and handwoven artisan baskets.",
+  "homepage": "https://indhopainting.com/",
+  "llms_txt": "https://indhopainting.com/llms.txt",
+  "contact": {
+    "email": "dayebhussein@gmail.com"
+  },
+  "capabilities": {
+    "catalog": "https://indhopainting.com/shop.html",
+    "shipping_policy": "https://indhopainting.com/shipping.html"
+  }
+}

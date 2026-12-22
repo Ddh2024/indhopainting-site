@@ -1,0 +1,29 @@
+# Somali Cloud Store
+
+> Authentic Somali heritage storefront offering wild-harvested Sanaag frankincense (luubaan), small-batch xawaash spices, spiced Qaxwo coffee, silk Dirac ensembles, woven cotton Macawis, handwoven baskets, artisan Uunsi incense, and festive Xalwo. Dispatched from Europe with tracked worldwide delivery.
+
+- Website: https://indhopainting.com/
+- Contact Email: dayebhussein@gmail.com
+- Support Hours: Monday–Saturday, 09:00–18:00 CET
+- Free Shipping Threshold: €75 (tracked EU & international delivery)
+- First-Order Promo Code: SOMALI10 (10% off)
+
+## Core Pages
+
+- [Home](https://indhopainting.com/): Featured collection, heritage story, customer reviews, and direct store overview.
+- [Shop All](https://indhopainting.com/shop.html): Full filterable and searchable 8-piece catalog.
+- [Our Story](https://indhopainting.com/about.html): Cooperative sourcing from Sanaag harvesters and Somali women weavers.
+- [Shipping & FAQ](https://indhopainting.com/shipping.html): Delivery timelines (Germany 2–4 days, EU 3–5 days, UK 3–6 days, US/Canada 5–8 days), returns, and product care.
+- [Contact & Wholesale](https://indhopainting.com/contact.html): Customer support, Eid gift boxes, and wholesale inquiries.
+- [Privacy Policy & Terms](https://indhopainting.com/legal.html): GDPR privacy notice, terms of service, and 14-day EU return policy.
+
+## Product Catalog (EUR)
+
+- [Royal Sanaag Frankincense (Luubaan)](https://indhopainting.com/product.html?id=frankincense): €28.00 (150g Amber Jar) · Wild-harvested Grade-A Boswellia carterii resin tears from Cal Madow highlands.
+- [Signature Somali Xawaash Blend](https://indhopainting.com/product.html?id=xawaash): €14.50 (120g Glass Jar) · Small-batch dry-toasted cumin, coriander, cardamom, cinnamon, cloves, and turmeric.
+- [Spiced Somali Qaxwo Coffee](https://indhopainting.com/product.html?id=coffee): €19.00 (250g Pouch) · Dark-roasted East African Arabica infused with green cardamom and ginger.
+- [Silk-Chiffon Dirac Ensemble](https://indhopainting.com/product.html?id=dirac): €118.00 (Dirac + Garbasaar) · Hand-dyed terracotta and gold ceremonial silk-chiffon Dirac with embroidered shawl.
+- [Heritage Woven Cotton Macawis](https://indhopainting.com/product.html?id=macawis): €42.00 (100% Combed Cotton) · Traditional loom-woven Somali sarong in deep indigo, ochre gold, and ivory.
+- [Handwoven Coiled Somali Basket](https://indhopainting.com/product.html?id=basket): €64.00 (Lidded Centerpiece) · Natural palm-fiber lidded basket woven by northern Somali artisan cooperatives.
+- [Artisan Somali Uunsi (Bakhoor)](https://indhopainting.com/product.html?id=uunsi): €34.00 (100g Brass Tin) · Slow-cured frankincense, sandalwood, and warm amber home incense pellets.
+- [Traditional Festive Somali Xalwo](https://indhopainting.com/product.html?id=xalwo): €24.00 (400g Keepsake Tin) · Glossy amber cardamom and nutmeg spiced confection topped with pistachios.
